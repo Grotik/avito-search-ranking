@@ -61,7 +61,7 @@ python -m src.train --data-dir ./data --cache-dir ./cache --output-dir ./outputs
 
 После выполнения в папке `outputs/` появятся два файла:
 - `submission_final.csv` (`979 632` строки с колонками `search_id, item_id, score`)
-- `submission_final_top10.txt` (упакованный файл для отправки на проверку)
+- `submission_final_top10.txt` 
 
 Для полного пересчёта с нуля без использования кэша добавьте флаг `--no-cache`
 
