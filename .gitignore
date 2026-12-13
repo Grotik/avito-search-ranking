@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Competition data & generated submissions
+*.csv
+*.csv.gz
+*.gz
+*.parquet
+submission*.txt
+pack_submission.py
+
+# Local caches & model artifacts
+cache/
+outputs/
+*.dat
+*.npz
+*.npy
+*.pkl
+*.bin
+*.safetensors
+.DS_Store
+Thumbs.db
